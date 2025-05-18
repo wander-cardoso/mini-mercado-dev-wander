@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+:root {
+  /* claro */
+  --background:rgb(245, 245, 245);
+  --bg-primary:rgb(10, 50, 171);
+  --bg-secondary: #79716b;
+  --bg-tertiary: #d6d3d1;
+  --bg-skill: #ffffff;
+  --bg-skill-hover: #e5e5e5;
+  --bg-mobile: #d6d3d1;
+  --bg-accent: #032e15;
+  --bg-text: #d6d3d1;
+  --text-primary: #006045;
+  --text-secondary: #FFEE58;
+  --text-tertiary: #292524;
+  --text-mobile: #000000;
+  --accent__one: #032e15;
+  --button-bg: #d6d3d1;
+  --button-bg-hover: #a1a1a1;
+  --button-text: #ffffff;
+  --border-color: #d6d3d1;
+  --accent: #000000;
+}
+
+
+@layer base {
+  * {
+    @apply ;
+  }
+  body {
+    @apply ;
+  }
+}
